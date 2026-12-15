@@ -2,6 +2,7 @@
 
 ## Highlighted Features
 
+* Improve authority change request handling in the admin UI (Gareth Rees)
 * Publish an XML sitemap, so search engines can index the requests and
   authorities they cannot reach by following links (Ben Fairless)
 * Fix "Revert back to admin" after "Log in as" (Laurent Savaete, Graeme
